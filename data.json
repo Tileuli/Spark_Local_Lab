@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Alice",
+    "age": 23,
+    "city": "New York",
+    "scores": {
+      "math": 85,
+      "english": 90
+    }
+  },
+  {
+    "name": "Bob",
+    "age": 17,
+    "city": "London",
+    "scores": {
+      "math": 78,
+      "english": 82
+    }
+  },
+  {
+    "name": "Charlie",
+    "age": 30,
+    "city": "New York",
+    "scores": {
+      "math": 92,
+      "english": 88
+    }
+  },
+  {
+    "name": "David",
+    "age": 21,
+    "city": "Paris",
+    "scores": {
+      "math": 74,
+      "english": 79
+    }
+  },
+  {
+    "name": "Eva",
+    "age": 19,
+    "city": "London",
+    "scores": {
+      "math": 88,
+      "english": 91
+    }
+  }
+]
